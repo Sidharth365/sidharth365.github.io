@@ -18,7 +18,16 @@ A modern, responsive, and performance-optimized personal portfolio website engin
   5. **Voice Recognition System** (Web Speech API / Real-time Transcription)
   6. **QR Code Generator** (HTML5 Canvas / Client-side Utility)
 - **Academic Milestone Timeline**: MCA (Amal Jyothi College), BCA (BVM Holy Cross College, CGPA: 6.89), Class XII (80%), and Class X (98% Distinction).
-- **Professional Certifications Grid**: JIRA (Simplilearn), Prompt Engineering (Simplilearn), AI for Everyone (Coursera), Frontend Development (NxtWave), and Communication Skills (ASAP Kerala).
+- **Professional Certifications Grid (9 Verified Credentials)**:
+  1. **e-Yantra Innovation Challenge (eYIC 2026-27)** (IIT Bombay / Dept. of CSE)
+  2. **C Programming Proficiency** (Infosys Springboard)
+  3. **Programming in C** (Infosys Springboard)
+  4. **Figma UI/UX Workshop** (AiTHRA 2026 Techfest / Amal Jyothi College)
+  5. **JIRA Agile Project Management** (Simplilearn)
+  6. **Prompt Engineering** (Simplilearn)
+  7. **AI for Everyone** (Coursera / DeepLearning.AI)
+  8. **Frontend Development (HTML, CSS, JS)** (NxtWave)
+  9. **Professional Communication Skills** (ASAP Kerala / Govt. of Kerala)
 - **Interactive Resume Modal**: View the complete formatted resume directly in a sleek popup modal or click **"Print / Save PDF"** for an instant print-optimized CV.
 - **Contact & Connect**: Direct email with 1-click clipboard copy + toast feedback, direct phone link, interactive contact form with instant `mailto:` dispatch, and direct links to GitHub & LinkedIn.
 
@@ -28,6 +37,11 @@ A modern, responsive, and performance-optimized personal portfolio website engin
 
 ```text
 sidharth-portfolio/
+├── certificates/    # Verified certificate credential assets
+│   ├── figma_workshop.jpg
+│   ├── iit_bombay_eyantra.jpg
+│   ├── infosys_c_proficiency.jpg
+│   └── infosys_programming_in_c.jpg
 ├── index.html       # Semantic HTML5 markup, Tailwind CSS styling & content
 ├── style.css        # Custom animations, glassmorphism blur, glowing mesh & scrollbar
 ├── script.js        # Interactive typewriter, active navigation, modal & toast logic
