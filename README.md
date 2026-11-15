@@ -10,13 +10,15 @@ A modern, responsive, and performance-optimized personal portfolio website engin
 - **Dynamic Hero Section**: Interactive typewriter animation, status indicator ("Available for Projects & Tech Roles"), quick contact pills, and key stats metrics.
 - **Interactive Developer Profile Card**: Mock terminal status and JSON developer object preview.
 - **Skills Matrix**: Categorized tech stacks spanning Programming Languages, Web Frameworks, Databases & DBMS, Emerging AI / APIs, and Leadership abilities.
-- **Curated Projects Showcase**:
-  1. **AutoPedika.in (ഓട്ടോപേടിക)** (Django 5.x / Python / Bootstrap 5 / Chart.js / Vehicle Marketplace)
+- **Curated Projects Showcase (8 Production & Core Projects)**:
+  1. **AutoPedika.in (ഓട്ടോപേടിക)** (Django 5.x / Python / Bootstrap 5 / Chart.js / Kerala Vehicle Marketplace)
   2. **SnapTune 🎵📸** (React 18 / Multimodal Google Gemini Vision AI / Node.js / Express / Tailwind)
-  3. **Smart Home Service Booking System** (Full-Stack / Python / PHP / MySQL)
-  4. **Trailerverse** (TMDB API / JavaScript / Tailwind CSS)
-  5. **Voice Recognition System** (Web Speech API / Real-time Transcription)
-  6. **QR Code Generator** (HTML5 Canvas / Client-side Utility)
+  3. **Smart Home Service Booking System** (Full-Stack / Python / PHP / MySQL / Dispatch & Service Tracking)
+  4. **ReBuild — Material Reuse Marketplace** (Circular Economy / Flask / Leaflet.js / ReportLab PDF / Waste Diversion)
+  5. **AptiPro — Placement Assessment Portal** (EdTech / Django 5.x / Multi-tenant Testing Engine / Leaderboards)
+  6. **Trailerverse** (TMDB REST API / JavaScript ES6+ / Tailwind CSS)
+  7. **Voice Recognition System** (Web Speech API / Browser Accessibility / Real-time Transcription)
+  8. **QR Code Generator** (HTML5 Canvas / Client-side Utility / PNG Export)
 - **Academic Milestone Timeline**: MCA (Amal Jyothi College), BCA (BVM Holy Cross College, CGPA: 6.89), Class XII (80%), and Class X (98% Distinction).
 - **Professional Certifications Grid (9 Verified Credentials)**:
   1. **e-Yantra Innovation Challenge (eYIC 2026-27)** (IIT Bombay / Dept. of CSE)
@@ -37,11 +39,6 @@ A modern, responsive, and performance-optimized personal portfolio website engin
 
 ```text
 sidharth-portfolio/
-├── certificates/    # Verified certificate credential assets
-│   ├── figma_workshop.jpg
-│   ├── iit_bombay_eyantra.jpg
-│   ├── infosys_c_proficiency.jpg
-│   └── infosys_programming_in_c.jpg
 ├── index.html       # Semantic HTML5 markup, Tailwind CSS styling & content
 ├── style.css        # Custom animations, glassmorphism blur, glowing mesh & scrollbar
 ├── script.js        # Interactive typewriter, active navigation, modal & toast logic

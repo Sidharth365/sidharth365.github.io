@@ -112,47 +112,9 @@ function closeResumeModal() {
   }
 }
 
-// Certificate Lightbox Modal Handlers
-function openCertModal(imgSrc, title, issuer, details) {
-  const modal = document.getElementById('cert-modal');
-  const modalImg = document.getElementById('cert-modal-img');
-  const modalTitle = document.getElementById('cert-modal-title');
-  const modalIssuer = document.getElementById('cert-modal-issuer');
-  const modalDetails = document.getElementById('cert-modal-details');
-  const modalDownload = document.getElementById('cert-modal-download');
-
-  if (modal && modalImg) {
-    modalImg.src = imgSrc;
-    if (modalTitle) modalTitle.textContent = title;
-    if (modalIssuer) modalIssuer.textContent = issuer;
-    if (modalDetails) modalDetails.textContent = details;
-    if (modalDownload) modalDownload.href = imgSrc;
-    modal.classList.remove('hidden');
-    document.body.style.overflow = 'hidden';
-  }
-}
-
-function closeCertModal() {
-  const modal = document.getElementById('cert-modal');
-  if (modal) {
-    modal.classList.add('hidden');
-    document.body.style.overflow = 'auto';
-  }
-}
-
-const certModal = document.getElementById('cert-modal');
-if (certModal) {
-  certModal.addEventListener('click', (e) => {
-    if (e.target === certModal) closeCertModal();
-  });
-}
-
-// Close modals when pressing Escape
+// Close modal when clicking outside or pressing Escape
 window.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') {
-    closeResumeModal();
-    closeCertModal();
-  }
+  if (e.key === 'Escape') closeResumeModal();
 });
 
 const resumeModal = document.getElementById('resume-modal');
