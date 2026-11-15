@@ -950,31 +950,64 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         
         <!-- Cert 1: IIT Bombay e-Yantra -->
-        <div class="glass-card rounded-2xl p-6 space-y-4 hover:border-amber-500/50 transition-all flex flex-col justify-between">
+        <div class="glass-card rounded-2xl p-6 space-y-4 hover:border-amber-500/50 transition-all flex flex-col justify-between group">
           <div class="space-y-4">
+            <!-- Header Badge & Icon -->
             <div class="flex items-center justify-between">
               <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold">
                 <i class="fas fa-microchip text-xl"></i>
               </div>
               <span class="text-xs font-mono text-amber-300 bg-amber-950/60 px-2.5 py-1 rounded border border-amber-800/80 font-semibold">IIT Bombay</span>
             </div>
+
+            <!-- Certificate Thumbnail Preview -->
+            <div class="relative rounded-xl overflow-hidden border border-slate-800 cursor-pointer group/thumb bg-slate-950 aspect-[16/10]" onclick="openCertModal('certificates/iit_bombay_eyantra.jpg', 'e-Yantra Innovation Challenge (eYIC 2026-27)', 'IIT Bombay (Dept. of CSE) • MHRD Govt. of India', 'Ref: eY-1126-000278 | Date: 9 Oct 2026 | Held at KMEA Engg. College, Kerala')">
+              <img src="certificates/iit_bombay_eyantra.jpg" alt="IIT Bombay e-Yantra Certificate" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+              <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover/thumb:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white font-medium text-xs">
+                <i class="fas fa-magnifying-glass-plus text-amber-400 text-sm"></i>
+                <span>Click to Preview</span>
+              </div>
+            </div>
+
             <div>
-              <h3 class="text-base font-bold text-white">e-Yantra Innovation Challenge (eYIC)</h3>
-              <p class="text-xs text-slate-400 mt-1 leading-relaxed">
-                In-person Ideation Workshop certificate conducted by Department of CSE, IIT Bombay at KMEA Engineering College under MHRD, Govt. of India.
-              </p>
+              <h3 class="text-base font-bold text-white group-hover:text-amber-400 transition-colors">e-Yantra Innovation Challenge (eYIC 2026-27)</h3>
+              <p class="text-xs text-amber-300/90 font-mono mt-0.5">Department of Computer Science & Engineering, IIT Bombay</p>
+              <div class="flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-slate-400 font-mono mt-1.5 pb-2 border-b border-slate-800/80">
+                <span><i class="fas fa-calendar-day text-amber-400 mr-1"></i>9 Oct 2026</span>
+                <span><i class="fas fa-location-dot text-amber-400 mr-1"></i>KMEA College, Kerala</span>
+                <span><i class="fas fa-id-badge text-amber-400 mr-1"></i>Ref: eY-1126-000278</span>
+              </div>
+              <ul class="text-xs text-slate-400 mt-2 space-y-1.5 list-disc list-inside leading-relaxed">
+                <li>Selected participant representing Amal Jyothi College at the National In-person Ideation Workshop.</li>
+                <li>Sponsored by Ministry of Education / MHRD under National Mission on Education through ICT (NMEICT).</li>
+                <li>Endorsed by Prof. Shivaram Kalyanakrishnan, Principal Investigator, e-Yantra, IIT Bombay.</li>
+              </ul>
+            </div>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Robotics Ideation</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">IIT Bombay</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">MHRD / NMEICT</span>
             </div>
           </div>
+
           <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
-            <span class="text-emerald-400 flex items-center gap-1"><i class="fas fa-circle-check"></i> Verified</span>
-            <a href="certificates/iit_bombay_eyantra.jpg" target="_blank" class="text-xs text-sky-400 hover:text-sky-300 flex items-center gap-1 font-mono hover:underline">
-              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i> View Credential
-            </a>
+            <span class="text-emerald-400 flex items-center gap-1"><i class="fas fa-circle-check"></i> Verified Letter</span>
+            <div class="flex items-center gap-2">
+              <button onclick="openCertModal('certificates/iit_bombay_eyantra.jpg', 'e-Yantra Innovation Challenge (eYIC 2026-27)', 'IIT Bombay (Dept. of CSE) • MHRD Govt. of India', 'Ref: eY-1126-000278 | Date: 9 Oct 2026 | KMEA Engineering College, Kerala')" class="text-xs text-sky-400 hover:text-sky-300 flex items-center gap-1 font-mono">
+                <i class="fas fa-eye text-[11px]"></i> Preview
+              </button>
+              <span class="text-slate-600">•</span>
+              <a href="certificates/iit_bombay_eyantra.jpg" target="_blank" class="text-xs text-slate-400 hover:text-white flex items-center gap-1 font-mono">
+                <i class="fas fa-arrow-up-right-from-square text-[10px]"></i> Open
+              </a>
+            </div>
           </div>
         </div>
 
         <!-- Cert 2: Infosys Springboard C Proficiency -->
-        <div class="glass-card rounded-2xl p-6 space-y-4 hover:border-sky-500/50 transition-all flex flex-col justify-between">
+        <div class="glass-card rounded-2xl p-6 space-y-4 hover:border-sky-500/50 transition-all flex flex-col justify-between group">
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <div class="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center font-bold">
@@ -982,23 +1015,55 @@
               </div>
               <span class="text-xs font-mono text-sky-300 bg-sky-950/60 px-2.5 py-1 rounded border border-sky-800/80 font-semibold">Infosys Springboard</span>
             </div>
+
+            <!-- Certificate Thumbnail Preview -->
+            <div class="relative rounded-xl overflow-hidden border border-slate-800 cursor-pointer group/thumb bg-slate-950 aspect-[16/10]" onclick="openCertModal('certificates/infosys_c_proficiency.jpg', 'C Programming Proficiency Certification', 'Infosys Springboard • Program Completion Certificate', 'Completed: October 24, 2026 | Issued: October 25, 2026 | Verify: verify.onwingspan.com')">
+              <img src="certificates/infosys_c_proficiency.jpg" alt="Infosys C Programming Proficiency Certificate" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+              <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover/thumb:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white font-medium text-xs">
+                <i class="fas fa-magnifying-glass-plus text-sky-400 text-sm"></i>
+                <span>Click to Preview</span>
+              </div>
+            </div>
+
             <div>
-              <h3 class="text-base font-bold text-white">C Programming Proficiency</h3>
-              <p class="text-xs text-slate-400 mt-1 leading-relaxed">
-                Advanced procedural programming, pointers, memory allocation, and algorithmic structures validated by Infosys Springboard.
-              </p>
+              <h3 class="text-base font-bold text-white group-hover:text-sky-400 transition-colors">C Programming Proficiency</h3>
+              <p class="text-xs text-sky-300/90 font-mono mt-0.5">Infosys Limited • Springboard Program</p>
+              <div class="flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-slate-400 font-mono mt-1.5 pb-2 border-b border-slate-800/80">
+                <span><i class="fas fa-calendar-check text-sky-400 mr-1"></i>Completed: 24 Oct 2026</span>
+                <span><i class="fas fa-qrcode text-sky-400 mr-1"></i>QR Verified</span>
+                <span><i class="fas fa-shield-halved text-sky-400 mr-1"></i>Wingspan Verified</span>
+              </div>
+              <ul class="text-xs text-slate-400 mt-2 space-y-1.5 list-disc list-inside leading-relaxed">
+                <li>Validates advanced proficiency in C data manipulation, memory safety, and pointer structures.</li>
+                <li>Dynamic memory allocation patterns (`malloc`, `calloc`, `realloc`, `free`) and memory safety.</li>
+                <li>Authorized by Satheesha B. Nanjappa, Senior VP & Head - Education & Training, Infosys Ltd.</li>
+              </ul>
+            </div>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Advanced C</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Pointer Arithmetic</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Memory Optimization</span>
             </div>
           </div>
+
           <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
-            <span class="text-emerald-400 flex items-center gap-1"><i class="fas fa-circle-check"></i> Verified</span>
-            <a href="certificates/infosys_c_proficiency.jpg" target="_blank" class="text-xs text-sky-400 hover:text-sky-300 flex items-center gap-1 font-mono hover:underline">
-              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i> View Credential
-            </a>
+            <span class="text-emerald-400 flex items-center gap-1"><i class="fas fa-circle-check"></i> Infosys Verified</span>
+            <div class="flex items-center gap-2">
+              <button onclick="openCertModal('certificates/infosys_c_proficiency.jpg', 'C Programming Proficiency Certification', 'Infosys Springboard • Program Completion Certificate', 'Completed: October 24, 2026 | Issued: October 25, 2026 | Verify: verify.onwingspan.com')" class="text-xs text-sky-400 hover:text-sky-300 flex items-center gap-1 font-mono">
+                <i class="fas fa-eye text-[11px]"></i> Preview
+              </button>
+              <span class="text-slate-600">•</span>
+              <a href="certificates/infosys_c_proficiency.jpg" target="_blank" class="text-xs text-slate-400 hover:text-white flex items-center gap-1 font-mono">
+                <i class="fas fa-arrow-up-right-from-square text-[10px]"></i> Open
+              </a>
+            </div>
           </div>
         </div>
 
         <!-- Cert 3: Infosys Springboard Programming in C -->
-        <div class="glass-card rounded-2xl p-6 space-y-4 hover:border-blue-500/50 transition-all flex flex-col justify-between">
+        <div class="glass-card rounded-2xl p-6 space-y-4 hover:border-blue-500/50 transition-all flex flex-col justify-between group">
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center font-bold">
@@ -1006,42 +1071,106 @@
               </div>
               <span class="text-xs font-mono text-blue-300 bg-blue-950/60 px-2.5 py-1 rounded border border-blue-800/80 font-semibold">Infosys Springboard</span>
             </div>
+
+            <!-- Certificate Thumbnail Preview -->
+            <div class="relative rounded-xl overflow-hidden border border-slate-800 cursor-pointer group/thumb bg-slate-950 aspect-[16/10]" onclick="openCertModal('certificates/infosys_programming_in_c.jpg', 'Programming in C Certification', 'Infosys Springboard • Course Completion Certificate', 'Issued: October 5, 2026 | Verify: verify.onwingspan.com')">
+              <img src="certificates/infosys_programming_in_c.jpg" alt="Infosys Programming in C Certificate" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+              <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover/thumb:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white font-medium text-xs">
+                <i class="fas fa-magnifying-glass-plus text-blue-400 text-sm"></i>
+                <span>Click to Preview</span>
+              </div>
+            </div>
+
             <div>
-              <h3 class="text-base font-bold text-white">Programming in C</h3>
-              <p class="text-xs text-slate-400 mt-1 leading-relaxed">
-                Core syntax, logic construction, control flows, functions, and standard I/O systems certified by Infosys Springboard.
-              </p>
+              <h3 class="text-base font-bold text-white group-hover:text-blue-400 transition-colors">Programming in C</h3>
+              <p class="text-xs text-blue-300/90 font-mono mt-0.5">Infosys Limited • Springboard Course</p>
+              <div class="flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-slate-400 font-mono mt-1.5 pb-2 border-b border-slate-800/80">
+                <span><i class="fas fa-calendar-check text-blue-400 mr-1"></i>Issued: 5 Oct 2026</span>
+                <span><i class="fas fa-qrcode text-blue-400 mr-1"></i>Wingspan Verified</span>
+                <span><i class="fas fa-graduation-cap text-blue-400 mr-1"></i>Course Completion</span>
+              </div>
+              <ul class="text-xs text-slate-400 mt-2 space-y-1.5 list-disc list-inside leading-relaxed">
+                <li>Comprehensive coverage of procedural architecture, loop controls, functions, and arrays.</li>
+                <li>Modular decomposition using custom headers, standard library routines, and file I/O operations.</li>
+                <li>Rigorous assessment testing debugging proficiency and systems software fundamentals.</li>
+              </ul>
+            </div>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Core C</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Procedural Design</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Algorithms</span>
             </div>
           </div>
+
           <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
-            <span class="text-emerald-400 flex items-center gap-1"><i class="fas fa-circle-check"></i> Verified</span>
-            <a href="certificates/infosys_programming_in_c.jpg" target="_blank" class="text-xs text-sky-400 hover:text-sky-300 flex items-center gap-1 font-mono hover:underline">
-              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i> View Credential
-            </a>
+            <span class="text-emerald-400 flex items-center gap-1"><i class="fas fa-circle-check"></i> Infosys Verified</span>
+            <div class="flex items-center gap-2">
+              <button onclick="openCertModal('certificates/infosys_programming_in_c.jpg', 'Programming in C Certification', 'Infosys Springboard • Course Completion Certificate', 'Issued: October 5, 2026 | Verify: verify.onwingspan.com')" class="text-xs text-sky-400 hover:text-sky-300 flex items-center gap-1 font-mono">
+                <i class="fas fa-eye text-[11px]"></i> Preview
+              </button>
+              <span class="text-slate-600">•</span>
+              <a href="certificates/infosys_programming_in_c.jpg" target="_blank" class="text-xs text-slate-400 hover:text-white flex items-center gap-1 font-mono">
+                <i class="fas fa-arrow-up-right-from-square text-[10px]"></i> Open
+              </a>
+            </div>
           </div>
         </div>
 
         <!-- Cert 4: Figma Workshop AiTHRA 2026 -->
-        <div class="glass-card rounded-2xl p-6 space-y-4 hover:border-pink-500/50 transition-all flex flex-col justify-between">
+        <div class="glass-card rounded-2xl p-6 space-y-4 hover:border-pink-500/50 transition-all flex flex-col justify-between group">
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <div class="w-10 h-10 rounded-xl bg-pink-500/10 text-pink-400 flex items-center justify-center font-bold">
                 <i class="fab fa-figma text-xl"></i>
               </div>
-              <span class="text-xs font-mono text-pink-300 bg-pink-950/60 px-2.5 py-1 rounded border border-pink-800/80 font-semibold">AiTHRA 2026</span>
+              <span class="text-xs font-mono text-pink-300 bg-pink-950/60 px-2.5 py-1 rounded border border-pink-800/80 font-semibold">AiTHRA 2026 Techfest</span>
             </div>
+
+            <!-- Certificate Thumbnail Preview -->
+            <div class="relative rounded-xl overflow-hidden border border-slate-800 cursor-pointer group/thumb bg-slate-950 aspect-[16/10]" onclick="openCertModal('certificates/figma_workshop.jpg', 'Figma UI/UX Workshop Certification', 'AiTHRA - National Level Techfest 2026 • Amal Jyothi Autonomous', 'Held on: October 30th & 31st, 2026 | Dept. of Computer Applications')">
+              <img src="certificates/figma_workshop.jpg" alt="AiTHRA Figma Workshop Certificate" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+              <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover/thumb:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white font-medium text-xs">
+                <i class="fas fa-magnifying-glass-plus text-pink-400 text-sm"></i>
+                <span>Click to Preview</span>
+              </div>
+            </div>
+
             <div>
-              <h3 class="text-base font-bold text-white">Figma UI/UX Workshop</h3>
-              <p class="text-xs text-slate-400 mt-1 leading-relaxed">
-                National-level Techfest workshop participation covering UI wireframing, component design systems, and responsive prototypes at Amal Jyothi College.
-              </p>
+              <h3 class="text-base font-bold text-white group-hover:text-pink-400 transition-colors">Figma UI/UX Design Workshop</h3>
+              <p class="text-xs text-pink-300/90 font-mono mt-0.5">Amal Jyothi College of Engineering Autonomous</p>
+              <div class="flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-slate-400 font-mono mt-1.5 pb-2 border-b border-slate-800/80">
+                <span><i class="fas fa-calendar-day text-pink-400 mr-1"></i>30–31 Oct 2026</span>
+                <span><i class="fas fa-users text-pink-400 mr-1"></i>Students' Council</span>
+                <span><i class="fas fa-award text-pink-400 mr-1"></i>Silver Jubilee Edition</span>
+              </div>
+              <ul class="text-xs text-slate-400 mt-2 space-y-1.5 list-disc list-inside leading-relaxed">
+                <li>Hands-on participation in intensive 2-day national techfest Figma design & prototyping workshop.</li>
+                <li>Design systems, component variant architectures, auto-layout, and interactive micro-interactions.</li>
+                <li>Signed by Principal Dr. Lillykutty Jacob and HOD Computer Applications Dr. Bijimol TK.</li>
+              </ul>
+            </div>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Figma</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">UI/UX Design</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Prototyping</span>
             </div>
           </div>
+
           <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
-            <span class="text-emerald-400 flex items-center gap-1"><i class="fas fa-circle-check"></i> Verified</span>
-            <a href="certificates/figma_workshop.jpg" target="_blank" class="text-xs text-sky-400 hover:text-sky-300 flex items-center gap-1 font-mono hover:underline">
-              <i class="fas fa-arrow-up-right-from-square text-[10px]"></i> View Credential
-            </a>
+            <span class="text-emerald-400 flex items-center gap-1"><i class="fas fa-circle-check"></i> College Verified</span>
+            <div class="flex items-center gap-2">
+              <button onclick="openCertModal('certificates/figma_workshop.jpg', 'Figma UI/UX Workshop Certification', 'AiTHRA - National Level Techfest 2026 • Amal Jyothi Autonomous', 'Held on: October 30th & 31st, 2026 | Dept. of Computer Applications')" class="text-xs text-sky-400 hover:text-sky-300 flex items-center gap-1 font-mono">
+                <i class="fas fa-eye text-[11px]"></i> Preview
+              </button>
+              <span class="text-slate-600">•</span>
+              <a href="certificates/figma_workshop.jpg" target="_blank" class="text-xs text-slate-400 hover:text-white flex items-center gap-1 font-mono">
+                <i class="fas fa-arrow-up-right-from-square text-[10px]"></i> Open
+              </a>
+            </div>
           </div>
         </div>
 
@@ -1057,8 +1186,13 @@
             <div>
               <h3 class="text-base font-bold text-white">JIRA Agile Project Management</h3>
               <p class="text-xs text-slate-400 mt-1 leading-relaxed">
-                Agile methodologies, sprint planning, backlog grooming, workflow automation, and issue tracking.
+                Agile methodologies, sprint planning, backlog grooming, workflow automation, and enterprise issue tracking.
               </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Scrum</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Kanban</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Agile</span>
             </div>
           </div>
           <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
@@ -1079,8 +1213,12 @@
             <div>
               <h3 class="text-base font-bold text-white">Prompt Engineering Certification</h3>
               <p class="text-xs text-slate-400 mt-1 leading-relaxed">
-                Advanced prompt structuring, LLM context engineering, few-shot prompting, and generative AI productivity.
+                Advanced prompt structuring, LLM context engineering, few-shot prompting, and generative AI developer workflows.
               </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">LLM Prompting</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Generative AI</span>
             </div>
           </div>
           <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
@@ -1101,8 +1239,12 @@
             <div>
               <h3 class="text-base font-bold text-white">AI for Everyone Certification</h3>
               <p class="text-xs text-slate-400 mt-1 leading-relaxed">
-                Core concepts of Machine Learning, Deep Learning, AI business implementation, and algorithmic thinking.
+                Core concepts of Machine Learning, Deep Learning, AI business implementation, and algorithmic thinking by DeepLearning.AI.
               </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Machine Learning</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Deep Learning</span>
             </div>
           </div>
           <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
@@ -1123,8 +1265,13 @@
             <div>
               <h3 class="text-base font-bold text-white">Frontend Development (HTML, CSS, JS)</h3>
               <p class="text-xs text-slate-400 mt-1 leading-relaxed">
-                Building dynamic, accessible, and responsive user interfaces with semantic HTML, modern CSS, and JavaScript.
+                Building dynamic, accessible, and responsive user interfaces with semantic HTML, modern CSS styling, and JavaScript.
               </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">HTML5</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">CSS3</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">JavaScript</span>
             </div>
           </div>
           <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
@@ -1147,6 +1294,10 @@
               <p class="text-xs text-slate-400 mt-1 leading-relaxed">
                 Professional business communication, team coordination, presentation delivery, and interview etiquette.
               </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Leadership</span>
+              <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300">Communication</span>
             </div>
           </div>
           <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
@@ -1442,6 +1593,44 @@
         </button>
       </div>
 
+    </div>
+  </div>
+
+  <!-- Certificate Lightbox Modal -->
+  <div id="cert-modal" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-700 w-full max-w-4xl max-h-[92vh] rounded-2xl overflow-hidden flex flex-col shadow-2xl modal-enter">
+      <!-- Modal Header -->
+      <div class="px-6 py-4 bg-slate-950 border-b border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold">
+            <i class="fas fa-certificate text-lg"></i>
+          </div>
+          <div>
+            <h3 id="cert-modal-title" class="font-bold text-white text-base">Certificate Credential</h3>
+            <p id="cert-modal-issuer" class="text-xs text-slate-400 font-mono"></p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <a id="cert-modal-download" href="#" target="_blank" download class="px-3 py-1.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-white text-xs font-semibold flex items-center gap-1.5 transition-colors">
+            <i class="fas fa-download"></i>
+            <span>Download</span>
+          </a>
+          <button onclick="closeCertModal()" class="text-slate-400 hover:text-white text-lg p-1">
+            <i class="fas fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+      <!-- Modal Image View -->
+      <div class="p-4 sm:p-6 overflow-y-auto flex items-center justify-center bg-slate-950/80">
+        <img id="cert-modal-img" src="" alt="Certificate" class="max-h-[68vh] w-auto max-w-full rounded-lg shadow-2xl border border-slate-800 object-contain">
+      </div>
+      <!-- Modal Footer -->
+      <div class="px-6 py-3 bg-slate-950 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+        <span id="cert-modal-details" class="font-mono text-slate-300"></span>
+        <button onclick="closeCertModal()" class="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold rounded-lg transition-colors">
+          Close Preview
+        </button>
+      </div>
     </div>
   </div>
 
