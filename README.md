@@ -20,16 +20,22 @@ A modern, responsive, and performance-optimized personal portfolio website engin
   7. **Voice Recognition System** (Web Speech API / Browser Accessibility / Real-time Transcription)
   8. **QR Code Generator** (HTML5 Canvas / Client-side Utility / PNG Export)
 - **Academic Milestone Timeline**: MCA (Amal Jyothi College), BCA (BVM Holy Cross College, CGPA: 6.89), Class XII (80%), and Class X (98% Distinction).
-- **Professional Certifications Grid (9 Verified Credentials)**:
+- **Professional Certifications Grid (15 Verified Credentials)**:
   1. **e-Yantra Innovation Challenge (eYIC 2026-27)** (IIT Bombay / Dept. of CSE)
-  2. **C Programming Proficiency** (Infosys Springboard)
-  3. **Programming in C** (Infosys Springboard)
-  4. **Figma UI/UX Workshop** (AiTHRA 2026 Techfest / Amal Jyothi College)
-  5. **JIRA Agile Project Management** (Simplilearn)
-  6. **Prompt Engineering** (Simplilearn)
-  7. **AI for Everyone** (Coursera / DeepLearning.AI)
-  8. **Frontend Development (HTML, CSS, JS)** (NxtWave)
-  9. **Professional Communication Skills** (ASAP Kerala / Govt. of Kerala)
+  2. **Cyber First Responder Awareness Programme** (Kerala Police / Cyber Division / CLICK)
+  3. **TechA Responsive Website Developer Certification** (Infosys Springboard)
+  4. **Server-side Programming with Node.js for Beginners** (Infosys Springboard)
+  5. **Responsive Web Development with HTML5, CSS3, JavaScript** (Infosys Springboard)
+  6. **Beginning Responsive Web Development with HTML and CSS** (Infosys Springboard)
+  7. **Agile Scrum in Practice** (Infosys Springboard)
+  8. **C Programming Proficiency** (Infosys Springboard)
+  9. **Programming in C** (Infosys Springboard)
+  10. **Figma UI/UX Workshop** (AiTHRA 2026 Techfest / Amal Jyothi College)
+  11. **JIRA Agile Project Management** (Simplilearn)
+  12. **Prompt Engineering** (Simplilearn)
+  13. **AI for Everyone** (Coursera / DeepLearning.AI)
+  14. **Frontend Development (HTML, CSS, JS)** (NxtWave)
+  15. **Professional Communication Skills** (ASAP Kerala / Govt. of Kerala)
 - **Interactive Resume Modal**: View the complete formatted resume directly in a sleek popup modal or click **"Print / Save PDF"** for an instant print-optimized CV.
 - **Contact & Connect**: Direct email with 1-click clipboard copy + toast feedback, direct phone link, interactive contact form with instant `mailto:` dispatch, and direct links to GitHub & LinkedIn.
 
