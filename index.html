@@ -183,7 +183,7 @@
           <!-- Stats Ribbon -->
           <div class="pt-6 grid grid-cols-2 sm:grid-cols-4 gap-4 border-t border-slate-800/80">
             <div>
-              <div class="text-2xl font-bold text-white font-mono">8</div>
+              <div class="text-2xl font-bold text-white font-mono">11</div>
               <div class="text-xs text-slate-400">Featured Projects</div>
             </div>
             <div>
@@ -901,22 +901,22 @@
           </div>
         </div>
 
-        <!-- Project 8: QR Code Generator -->
+        <!-- Project 8: QR Studio -->
         <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group transition-all duration-300 hover:-translate-y-1">
           <div class="p-6 sm:p-8 space-y-4">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-mono font-semibold text-emerald-400 uppercase tracking-wider bg-emerald-500/10 px-3 py-1 rounded-md border border-emerald-500/20">Utility Application</span>
+              <span class="text-xs font-mono font-semibold text-emerald-400 uppercase tracking-wider bg-emerald-500/10 px-3 py-1 rounded-md border border-emerald-500/20">Full-Stack Utility</span>
               <div class="flex gap-2">
-                <a href="https://github.com/Sidharth365/QR-Code-Generator" target="_blank" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors" title="View Source on GitHub">
+                <a href="https://github.com/Sidharth365/QR-Generator" target="_blank" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors" title="View Source on GitHub">
                   <i class="fab fa-github"></i>
                 </a>
               </div>
             </div>
 
             <div>
-              <h3 class="text-2xl font-bold text-white group-hover:text-emerald-400 transition-colors">QR Code Generator</h3>
+              <h3 class="text-2xl font-bold text-white group-hover:text-emerald-400 transition-colors">QR Studio</h3>
               <p class="text-slate-400 text-sm mt-2 leading-relaxed">
-                A clean, responsive web application that instantly converts user-entered URLs, plaintext notes, or contact info into scannable high-resolution QR codes with immediate PNG download capability.
+                A full-stack QR code generator supporting links, plain text, images, and PDF files—backed by a Hono API and file hosting service so uploaded media resolves cleanly via scannable URLs.
               </p>
             </div>
 
@@ -924,34 +924,187 @@
             <ul class="space-y-2 text-xs text-slate-300 pt-2 border-t border-slate-800/80">
               <li class="flex items-start gap-2">
                 <i class="fas fa-check text-emerald-400 mt-0.5"></i>
-                <span>Instant client-side QR generation with real-time preview.</span>
+                <span>Supports Link, Text, Image, and PDF upload modes with live preview redrawing.</span>
               </li>
               <li class="flex items-start gap-2">
                 <i class="fas fa-check text-emerald-400 mt-0.5"></i>
-                <span>Direct high-resolution PNG download support for digital or print use.</span>
+                <span>Custom foreground/background palettes, error correction (L/M/Q/H), and 512–2048px PNG/SVG exports.</span>
               </li>
               <li class="flex items-start gap-2">
                 <i class="fas fa-check text-emerald-400 mt-0.5"></i>
-                <span>Zero backend dependency; ultra-fast client-side execution.</span>
+                <span>Shared Hono backend running locally on Bun or deployed to Cloudflare Workers with R2 storage.</span>
+              </li>
+            </ul>
+
+            <!-- Tech Pills -->
+            <div class="flex flex-wrap gap-2 pt-4">
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">TypeScript</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">React / Vite</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">Hono &amp; Bun</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">Cloudflare R2</span>
+            </div>
+          </div>
+
+          <div class="px-6 py-4 bg-slate-900/60 border-t border-slate-800/80 flex items-center justify-between">
+            <span class="text-xs font-mono text-slate-400">Status: Complete &amp; Cloud-Ready</span>
+            <a href="https://github.com/Sidharth365/QR-Generator" target="_blank" class="text-xs font-semibold text-emerald-400 hover:text-emerald-300 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+              Explore Project <i class="fas fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 9: MATHA STORES — Online Grocery E-Commerce -->
+        <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group transition-all duration-300 hover:-translate-y-1">
+          <div class="p-6 sm:p-8 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono font-semibold text-amber-400 uppercase tracking-wider bg-amber-500/10 px-3 py-1 rounded-md border border-amber-500/20">E-Commerce &amp; POS</span>
+              <div class="flex gap-2">
+                <a href="https://github.com/Sidharth365/Online_Grocery-shop" target="_blank" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors" title="View Source on GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-2xl font-bold text-white group-hover:text-amber-400 transition-colors">MATHA STORES — Grocery Platform</h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                A production-shaped Django e-commerce storefront and shopkeeper management dashboard featuring a 3D animated homepage, walk-in POS counter billing, and end-to-end order lifecycle tracking.
+              </p>
+            </div>
+
+            <!-- Highlights -->
+            <ul class="space-y-2 text-xs text-slate-300 pt-2 border-t border-slate-800/80">
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check text-amber-400 mt-0.5"></i>
+                <span>Three.js &amp; GSAP 3D animated storefront with live search, wishlist, coupons &amp; Razorpay HMAC verification.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check text-amber-400 mt-0.5"></i>
+                <span>Role-protected shopkeeper dashboard with Chart.js 14-day revenue analytics, inventory logs &amp; CSV exports.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check text-amber-400 mt-0.5"></i>
+                <span>Dedicated Counter Sale (POS) module supporting cash/UPI QR billing and atomic stock management.</span>
+              </li>
+            </ul>
+
+            <!-- Tech Pills -->
+            <div class="flex flex-wrap gap-2 pt-4">
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">Django 5.2</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">Python</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">Three.js &amp; GSAP</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">Chart.js</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">Razorpay</span>
+            </div>
+          </div>
+
+          <div class="px-6 py-4 bg-slate-900/60 border-t border-slate-800/80 flex items-center justify-between">
+            <span class="text-xs font-mono text-slate-400">Status: Production-Shaped</span>
+            <a href="https://github.com/Sidharth365/Online_Grocery-shop" target="_blank" class="text-xs font-semibold text-amber-400 hover:text-amber-300 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+              Explore Project <i class="fas fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 10: Brain.exe (OpenShift Web App) -->
+        <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group transition-all duration-300 hover:-translate-y-1">
+          <div class="p-6 sm:p-8 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono font-semibold text-pink-400 uppercase tracking-wider bg-pink-500/10 px-3 py-1 rounded-md border border-pink-500/20">Containerized Web App</span>
+              <div class="flex gap-2">
+                <a href="https://github.com/Sidharth365/Brain.exe" target="_blank" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors" title="View Source on GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-2xl font-bold text-white group-hover:text-pink-400 transition-colors">Brain.exe</h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                An interactive, humorous multi-page web experience packaged for Red Hat OpenShift deployment using a non-root UBI9 Nginx container, complete with mini-games and custom interactive pages.
+              </p>
+            </div>
+
+            <!-- Highlights -->
+            <ul class="space-y-2 text-xs text-slate-300 pt-2 border-t border-slate-800/80">
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check text-pink-400 mt-0.5"></i>
+                <span>Multi-page interactive UI including Home, About, Mini-Games, Roast Generator, and Contact views.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check text-pink-400 mt-0.5"></i>
+                <span>Containerized with Red Hat UBI9 Nginx compliant with OpenShift restricted-v2 SCC on port 8080.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check text-pink-400 mt-0.5"></i>
+                <span>Automated binary build deployment script (PowerShell) and TLS edge-terminated OpenShift manifests.</span>
+              </li>
+            </ul>
+
+            <!-- Tech Pills -->
+            <div class="flex flex-wrap gap-2 pt-4">
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">HTML5 / CSS3</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">JavaScript</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">Docker / UBI9</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">Red Hat OpenShift</span>
+            </div>
+          </div>
+
+          <div class="px-6 py-4 bg-slate-900/60 border-t border-slate-800/80 flex items-center justify-between">
+            <span class="text-xs font-mono text-slate-400">Status: OpenShift Ready</span>
+            <a href="https://github.com/Sidharth365/Brain.exe" target="_blank" class="text-xs font-semibold text-pink-400 hover:text-pink-300 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+              Explore Project <i class="fas fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 11: Half Adder Digital Logic Simulator -->
+        <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group transition-all duration-300 hover:-translate-y-1">
+          <div class="p-6 sm:p-8 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono font-semibold text-teal-400 uppercase tracking-wider bg-teal-500/10 px-3 py-1 rounded-md border border-teal-500/20">Educational Simulator</span>
+              <div class="flex gap-2">
+                <a href="https://github.com/Sidharth365/combinedassignment" target="_blank" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors" title="View Source on GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-2xl font-bold text-white group-hover:text-teal-400 transition-colors">Half Adder Logic Simulator</h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                An interactive browser-based digital electronics simulator that visualizes binary addition through live XOR (Sum) and AND (Carry) logic gates alongside a real-time truth table.
+              </p>
+            </div>
+
+            <!-- Highlights -->
+            <ul class="space-y-2 text-xs text-slate-300 pt-2 border-t border-slate-800/80">
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check text-teal-400 mt-0.5"></i>
+                <span>Tactile binary toggle switches (Input A &amp; B) animating bit signal flow across XOR and AND lanes.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check text-teal-400 mt-0.5"></i>
+                <span>Expandable live truth table dynamically highlighting active Sum and Carry gate states.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check text-teal-400 mt-0.5"></i>
+                <span>Dedicated interactive Learn guide and technical documentation for digital logic education.</span>
               </li>
             </ul>
 
             <!-- Tech Pills -->
             <div class="flex flex-wrap gap-2 pt-4">
               <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">JavaScript</span>
-              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">HTML5 Canvas</span>
-              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">Bootstrap</span>
-              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">Responsive UI</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">HTML5 / ARIA</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">CSS3</span>
+              <span class="px-2.5 py-1 bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 rounded">Digital Logic</span>
             </div>
           </div>
 
           <div class="px-6 py-4 bg-slate-900/60 border-t border-slate-800/80 flex items-center justify-between">
             <span class="text-xs font-mono text-slate-400">Status: Complete</span>
-            <a href="https://github.com/Sidharth365/QR-Code-Generator" target="_blank" class="text-xs font-semibold text-emerald-400 hover:text-emerald-300 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-              Explore Project <i class="fas fa-arrow-right text-xs"></i>
-            </a>
-          </div>
-        </div>
+            <a href="https://github.com/Sidharth365/combinedassignment" target="_blank" class="text-xs font-semibold text-teal-400 hover:text-teal-300 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
               Explore Project <i class="fas fa-arrow-right text-xs"></i>
             </a>
           </div>
@@ -1840,8 +1993,20 @@
               <p class="text-xs text-slate-300 print:text-gray-800">A browser-based tool that converts speech to text using the Web Speech API for fast and accessible note-taking (JavaScript, Web Speech API, HTML5).</p>
             </div>
             <div>
-              <h3 class="text-sm font-bold text-white print:text-black">• QR Code Generator</h3>
-              <p class="text-xs text-slate-300 print:text-gray-800">A simple web application that instantly creates scannable high-resolution QR codes with PNG download capability (JavaScript, HTML5 Canvas, Bootstrap).</p>
+              <h3 class="text-sm font-bold text-white print:text-black">• QR Studio — QR Code &amp; File Hosting App</h3>
+              <p class="text-xs text-slate-300 print:text-gray-800">Full-stack QR code generator supporting links, text, images, and PDFs with live preview, custom palettes, PNG/SVG export, Hono API, and Cloudflare Workers R2 storage (TypeScript, React, Vite, Bun, Hono).</p>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-white print:text-black">• MATHA STORES — Online Grocery E-Commerce &amp; POS</h3>
+              <p class="text-xs text-slate-300 print:text-gray-800">Django e-commerce storefront and shopkeeper dashboard featuring a Three.js/GSAP animated homepage, Razorpay HMAC-verified checkout, Chart.js revenue reports, and a walk-in Counter Sale POS module (Python, Django 5.2, Three.js, Chart.js).</p>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-white print:text-black">• Brain.exe — Containerized Interactive Web App</h3>
+              <p class="text-xs text-slate-300 print:text-gray-800">Interactive multi-page web experience packaged in a Red Hat UBI9 Nginx container compliant with OpenShift restricted-v2 SCC and automated deployment manifests (HTML5, CSS3, JavaScript, Docker, Red Hat OpenShift).</p>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-white print:text-black">• Half Adder Digital Logic Simulator</h3>
+              <p class="text-xs text-slate-300 print:text-gray-800">Browser-based digital electronics simulator visualizing binary addition across XOR and AND logic gates with an interactive live truth table and educational guide (JavaScript, HTML5, CSS3).</p>
             </div>
           </div>
         </div>

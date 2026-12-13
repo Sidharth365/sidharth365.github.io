@@ -10,15 +10,18 @@ A modern, responsive, and performance-optimized personal portfolio website engin
 - **Dynamic Hero Section**: Interactive typewriter animation, status indicator ("Available for Projects & Tech Roles"), quick contact pills, and key stats metrics.
 - **Interactive Developer Profile Card**: Mock terminal status and JSON developer object preview.
 - **Skills Matrix**: Categorized tech stacks spanning Programming Languages, Web Frameworks, Databases & DBMS, Emerging AI / APIs, and Leadership abilities.
-- **Curated Projects Showcase (8 Production & Core Projects)**:
+- **Curated Projects Showcase (11 Production & Core Projects)**:
   1. **AutoPedika.in (ഓട്ടോപേടിക)** (Django 5.x / Python / Bootstrap 5 / Chart.js / Kerala Vehicle Marketplace)
   2. **SnapTune 🎵📸** (React 18 / Multimodal Google Gemini Vision AI / Node.js / Express / Tailwind)
-  3. **Smart Home Service Booking System** (Full-Stack / Python / PHP / MySQL / Dispatch & Service Tracking)
-  4. **ReBuild — Material Reuse Marketplace** (Circular Economy / Flask / Leaflet.js / ReportLab PDF / Waste Diversion)
-  5. **AptiPro — Placement Assessment Portal** (EdTech / Django 5.x / Multi-tenant Testing Engine / Leaderboards)
-  6. **Trailerverse** (TMDB REST API / JavaScript ES6+ / Tailwind CSS)
-  7. **Voice Recognition System** (Web Speech API / Browser Accessibility / Real-time Transcription)
-  8. **QR Code Generator** (HTML5 Canvas / Client-side Utility / PNG Export)
+  3. **MATHA STORES — Online Grocery E-Commerce** (Django 5.2 / Three.js / GSAP / Chart.js / Razorpay / POS)
+  4. **Smart Home Service Booking System** (Full-Stack / Python / PHP / MySQL / Dispatch & Service Tracking)
+  5. **ReBuild — Material Reuse Marketplace** (Circular Economy / Flask / Leaflet.js / ReportLab PDF / Waste Diversion)
+  6. **AptiPro — Placement Assessment Portal** (EdTech / Django 5.x / Multi-tenant Testing Engine / Leaderboards)
+  7. **QR Studio** (TypeScript / React / Hono / Bun / Cloudflare Workers R2 / Custom QR & File Hosting)
+  8. **Brain.exe** (HTML5 / CSS3 / JS / Red Hat OpenShift UBI9 Nginx Containerized Web App)
+  9. **Half Adder Digital Logic Simulator** (Interactive XOR & AND Gate Simulator / Truth Table / Vanilla JS)
+  10. **Trailerverse** (TMDB REST API / JavaScript ES6+ / Tailwind CSS)
+  11. **Voice Recognition System** (Web Speech API / Browser Accessibility / Real-time Transcription)
 - **Academic Milestone Timeline**: MCA (Amal Jyothi College), BCA (BVM Holy Cross College, CGPA: 6.89), Class XII (80%), and Class X (98% Distinction).
 - **Professional Certifications Grid (15 Verified Credentials)**:
   1. **e-Yantra Innovation Challenge (eYIC 2026-27)** (IIT Bombay / Dept. of CSE)
